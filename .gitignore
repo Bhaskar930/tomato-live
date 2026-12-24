@@ -1,0 +1,11 @@
+
+# Local secrets, overrides & logs
+.env
+.env.*
+!.env.example
+*.local
+application-local.yml
+application-dev.yml
+*.log
+*.postman_collection.json
+*.postman_environment.json

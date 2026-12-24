@@ -35,7 +35,7 @@ public class RiderEntity {
     public Double getLastLat() { return lastLat; }
     public void setLastLat(Double lastLat) { this.lastLat = lastLat; }
     public Double getLastLng() { return lastLng; }
-    public void setLastLng(Double lastLng) { this.lastLng; }
+    public void setLastLng(Double lastLng) { this.lastLng = lastLng; }
     public Instant getLastSeenAt() { return lastSeenAt; }
     public void setLastSeenAt(Instant lastSeenAt) { this.lastSeenAt = lastSeenAt; }
 }
